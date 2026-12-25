@@ -24,9 +24,9 @@ body {
 .wrapper span {
   font-size: 40px;
   letter-spacing: 10px;
-  background: -webkit-linear-gradient(white, #38495a);
+  /* background: -webkit-linear-gradient(white, #38495a);
   -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  -webkit-text-fill-color: transparent; */
 }
 
 .profile-photo {
